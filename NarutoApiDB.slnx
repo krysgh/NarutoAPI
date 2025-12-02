@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ConsumeNarutoAPI/ConsumeNarutoAPI.csproj" />
+  <Project Path="NarutoModels/NarutoModels.csproj" Id="49d83680-73a6-4e79-8410-05de429e6e98" />
+</Solution>
